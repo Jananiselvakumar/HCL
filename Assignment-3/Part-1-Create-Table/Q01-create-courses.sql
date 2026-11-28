@@ -1,5 +1,4 @@
 -- Q1: College Course Catalog
-
 CREATE TABLE courses (
     course_id INT,
     course_name VARCHAR(100),
