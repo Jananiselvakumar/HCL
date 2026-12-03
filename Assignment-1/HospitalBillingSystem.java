@@ -48,7 +48,7 @@ class EmergencyDoctor extends Doctor {
     }
 }
 
-public class Hospital-Billing-System {
+public class HospitalBillingSystem {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

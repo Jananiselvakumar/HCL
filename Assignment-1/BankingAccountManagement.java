@@ -40,7 +40,7 @@ class CurrentAccount extends BankAccount {
     }
 }
 
-public class Banking-Account-Management {
+public class BankingAccountManagement {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

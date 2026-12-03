@@ -48,7 +48,7 @@ class Administrator implements AccessControl {
     }
 }
 
-public class Employee-Access-Permission-System {
+public class EmployeeAccessPermissionSystem {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

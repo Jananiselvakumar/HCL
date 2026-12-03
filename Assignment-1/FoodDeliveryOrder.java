@@ -32,7 +32,7 @@ class ExpressDelivery extends Delivery {
     }
 }
 
-public class Food-Delivery-Order {
+public class FoodDeliveryOrder {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

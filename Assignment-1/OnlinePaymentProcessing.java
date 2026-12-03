@@ -22,7 +22,7 @@ class WalletPayment implements Payment {
     }
 }
 
-public class Online-Payment-Processing {
+public class OnlinePaymentProcessing {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

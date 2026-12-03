@@ -58,7 +58,7 @@ class CloudCourse extends Course {
     }
 }
 
-public class Online-Course-Fee-Calculation {
+public class OnlineCourseFeeCalculation {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

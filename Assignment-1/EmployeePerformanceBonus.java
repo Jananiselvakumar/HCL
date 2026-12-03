@@ -52,7 +52,7 @@ class SalesEmployee extends Employee {
     }
 }
 
-public class Employee-Performance-Bonus {
+public class EmployeePerformanceBonus {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

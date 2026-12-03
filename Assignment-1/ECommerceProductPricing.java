@@ -46,7 +46,7 @@ class GroceryProduct extends Product {
     }
 }
 
-public class E-Commerce-Product-Pricing {
+public class ECommerceProductPricing {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
